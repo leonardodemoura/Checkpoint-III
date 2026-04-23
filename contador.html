@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contador Interativo</title>
+</head>
+<body>
+
+  <h1 id="numero">0</h1>
+
+  <button id="incrementar">Incrementar</button>
+  <button id="decrementar">Decrementar</button>
+  <button id="zerar">Zerar</button>
+
+  <script>
+    
+    let contador = 0;
+
+    
+    const numero = document.getElementById("numero");
+    const btnIncrementar = document.getElementById("incrementar");
+    const btnDecrementar = document.getElementById("decrementar");
+    const btnZerar = document.getElementById("zerar");
+
+    
+    function atualizarTela() {
+      numero.textContent = contador;
+
+     
+    }
+
+    
+    btnIncrementar.addEventListener("click", function() {
+      contador++;
+      atualizarTela();
+    });
+
+    btnDecrementar.addEventListener("click", function() {
+      contador--;
+      atualizarTela();
+    });
+
+    btnZerar.addEventListener("click", function() {
+      contador = 0;
+      atualizarTela();
+    });
+
+  </script>
+
+</body>
+</html>
